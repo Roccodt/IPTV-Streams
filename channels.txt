@@ -13,8 +13,8 @@
 104 Dance Moms
 104 Monthly Picks: NCAA Channel
 105 50 Cent Action
-106 America\'s Got Talent
 106 KMEL
+107 Bravo Vault
 108 Amasian TV
 108 The Walking Dead Universe
 110 Matthew Berry’s Fantasy Life
@@ -33,20 +33,20 @@
 1127 Sparkle Movies - Light & Love
 1150 Grjngo - Western Movies
 116 Telediario Now
-1165 NEW KMOVIES
 117 C4 en Alerta
 120 TeleFórmula
 1205 Sony One | Thriller TV
 1206 Sony One | Comedy TV
 1207 Sony One | FAVES
 1210 Mr.Bean Live
+1231 Hercules
+1233 The Incredible Hulk
 1240 More TV Sci-fi
 1245 Dynasty
 1260 Anger Management
 1261 Are We There Yet?
 1281 Sabrina The Teenage Witch
 1302 INFAST
-1308 Hot Ones
 131 TYT
 1310 Robot Wars by Mech+
 1311 Wipeout Xtra
@@ -68,7 +68,6 @@
 1431 Great British Menu
 1434 LITTLE WOMEN: LA
 1436 The Biggest Loser
-1438 Million Dollar Listing
 1439 Hoarders
 144 CANAL 6 Monterrey
 1440 Intervention
@@ -113,6 +112,7 @@
 1541 AWE Plus
 1561 Real Wild
 1563 Evolution Earth
+1565 Earth Touch TV
 1566 wildearth
 1567 Adventure Earth
 1568 Wonder
@@ -139,10 +139,10 @@
 1642 Trace Stars
 165 60 Minutes
 167 TODAY All Day
+1802 Super Mario Brothers
 1803 Slugterra
 1809 Mr.Bean
 1814 Yu-Gi-Oh
-1825 Rev and Roll
 1845 Arthur
 1859 Pop UP
 1860 POP
@@ -191,6 +191,7 @@
 217 WFN
 218 Vive Kanal D Drama
 219 Dog The Bounty Hunter
+220 Forensic Files
 220 InTrouble HD
 220 Paramount Movie Channel
 221 InFast-Lifestyle HD
@@ -209,7 +210,6 @@
 232 Gusto TV
 232 MasterChef
 233 Hells Kitchen
-234 It\'s Showtime at the Apollo
 235 Are We There Yet
 236 Love Thy Neighbor
 237 El Encantador de Perros
@@ -223,16 +223,14 @@
 242 Lone Star
 243 Movie Favorites by Lifetime
 244 Hersphere
-244 The Rifleman
 245 Love Wine
 245 The Good Wife
 247 Nip/Tuck
 248 Stories by AMC
-249 @K-MUSIC
 25 Words or Less
 250 Amasian TV
+251 NEW KPOP
 252 Screambox TV
-255 Super Channel Hearties
 256 Scares by Shudder
 257 Outersphere
 258 Alfred Hitchcock Presents
@@ -254,7 +252,6 @@
 276 MagellanTV Now
 277 Curiosity Now
 278 Modern Innovations
-279 Untold Stories of the ER
 280 The Incredible Dr Pol
 281 PBS Genealogy
 282 Confess by Nosey
@@ -270,7 +267,6 @@
 289 Love & Hip Hop
 289 MagellanTV Now
 290 All Reality We TV
-291 Cheaters
 292 Bad Girls Club
 292 The Mightiest by CTV
 293 Beyond History
@@ -311,7 +307,6 @@
 309 Action Hollywood Movies
 310 Game Show Central
 310 MotorTrend FAST TV
-310 Nickelodeon iCarly
 311 Daria
 311 Deal or No Deal
 313 Wipeout Xtra
@@ -326,6 +321,7 @@
 320 Ghost Hunters
 321 Crunchyroll
 321 YoungHollywood
+322 Little House on the Prairie
 323 Lifetime Movies Love & Drama
 324 Intervention
 324 MyTime Movie Network
@@ -346,7 +342,6 @@
 339 Nosey
 339 Project Runway
 339 Real Wild
-340 American Ninja Warrior
 340 Robot Wars by Mech+
 341 FailArmy
 341 People Are Awesome
@@ -362,14 +357,12 @@
 358 Crunchyroll
 359 ANIME x HIDIVE
 361 Anime 24/7
-362 ROMCOM K-Drama
-365 My Secret Romance
-370 Boys Over Flowers
+371 My Sassy Girl
 372 Las Vegas
 373 5-Minute Crafts
 373 Lawless
+374 NEW KFOOD
 374 Nash Bridges
-375 Cinderella and Four Knights
 375 Universal Crime
 376 Buen Viaje
 377 Crime ThrillHer
@@ -378,6 +371,7 @@
 379 Mission Impossible
 380 ION Mystery
 381 CSI: NY
+382 American Crimes
 383 First 48
 384 Oxygen True Crime Archives
 385 I (Almost) Got Away with It
@@ -404,7 +398,6 @@
 412 Kitchen Battles
 414 ITV Deportes
 420 FUEL TV
-430 BABY SHARK TV
 431 Bob Esponja Pantalones Cuadrados
 433 Nickelodeon Clásico
 435 Los Padrinos Mágicos
@@ -421,7 +414,7 @@
 453 Stadium
 454 WildEarth
 455 Evolution Earth
-455 Overtime
+460 essential;
 465 Power Nation
 466 The Bob Ross Channel
 471 DAZN Ringside
@@ -470,11 +463,10 @@
 504 Death Note
 505 GET Comedy
 505 Naruto Shippuden
-506 Cocobi
 506 Hunter x Hunter
 507 Captain Tsubasa
 507 Family Ties
-508 Kongsuni
+507 Robocar POLI
 508 Three\'s Company
 509 Cheers + Frasier
 510 Teenvee
@@ -491,8 +483,6 @@
 536 NEW KFOOD
 562 NEW KPOP
 566 Qwest TV
-574 @K-MUSIC
-575 Show Champion
 590 SpongeBob SquarePants
 591 NickToons
 593 Sonic The Hedgehog
@@ -503,6 +493,7 @@
 603 Kids TV
 603 Peppa Pig
 604 Super Simple Songs
+606 Baby Einstein
 606 Los archivos del FBI
 607 BABY SHARK TV
 608 Cazador de Homicidas
@@ -510,22 +501,23 @@
 609 Archivos Forenses
 610 Historias de Ultratumba
 611 Autentic History
+611 Rainbow Ruby
 611 The New Detectives
 612 Misterios sin Resolver
 613 Misterios Medicos
 614 PBS Retro
-622 El Peso del Amor
 622 History Hit
 625 PBS History
 626 PBS Science
 627 Garfield and Friends
 627 Modern Marvels
 630 BRAT TV
+630 La luz en tus ojos
+634 Cinderella and Four Knights
 642 InWonder HD
 648 Wonder
 650 FailArmy
 651 Las Mejores Bromas
-653 We Play
 670 Real Crime
 671 Crime 360
 699 DAZN TV
@@ -560,7 +552,6 @@
 732 Real Madrid
 738 Runtime Crimen
 741 Trace Stars
-743 Red Bull TV
 744 Filmelier TV Vida Real
 745 Runtime Comedia
 748 The Bob Ross Channel
@@ -607,6 +598,7 @@
 851 Rakuten Viki
 852 Duck Dynasty
 853 ROMCOM K-Drama
+855 My Little Pet
 857 NEW KFOOD
 858 Ax Men
 859 Ice Road Truckers
@@ -650,15 +642,16 @@ Aaliyah
 Aaliyah Hadid
 Aaliyah Hadid On Ricky's Room
 Acapulco Shore
+Action Hollywood Movies
 Action Movies - Rakuten TV (UK)
 Adrenalina Pura TV
 Adriana Maya
 Adriana Maya 2
-Adult Swim Infomercials
-Adult Swim Last Stream On The Left
+Adult Swim Daily Animated
 Adult Swim Loiter Squad
 Adult Swim Off The Air
-Adult Swim Robot Chicken
+Adult Swim Samurai Jack
+Adult Swim The Eric Andre Show
 AdultIPTV.net Anal
 AdultIPTV.net Asian
 AdultIPTV.net Big Ass
@@ -805,10 +798,12 @@ Big 12 Studios
 Big 12 Studios (CA)
 Big 12 Studios (USA)
 Big Brother
+Biography: The Icons (USA)
 Bizaar
 Bizarre Foods with Andrew Zimmern
 Black Family Sitcoms
 Black Ink Crew
+Black Jesus
 Blaze Live
 Blippi (USA)
 Blue Bloods
@@ -820,7 +815,6 @@ Bondi Rescue
 Bondi Rescue (USA)
 Born to Kill
 Born to Kill (UK)
-Boruto: Naruto Next Generations
 Boston 25
 Bounce
 Bounce XL
@@ -842,7 +836,7 @@ CBC Comedy (CA)
 CBS (KKTV)
 CBS (WHIO)
 CBS en español
-CG MMA En EspaÃ±ol (CA)
+CG MMA En EspaÃ±ol (USA)
 CJ ENM MOVIE
 CMT Equal Play
 COMET
@@ -887,6 +881,7 @@ Christmas 365
 Circle (USA)
 Circle Country
 Clarity 4K (USA)
+Clubbing TV
 Cold Case Files (USA)
 Comatozze
 Combat War Channel
@@ -902,6 +897,7 @@ Comedy Dynamics
 Comedy Dynamics (USA)
 Comedy Movies - Rakuten TV (UK)
 Comet
+Como Dice el Dicho (USA)
 Conan O'Brien TV (UK)
 Conan O'Brien TV (USA)
 Confess by Nosey
@@ -952,6 +948,7 @@ Deadly Women
 Deadly Women: powered by Banijay (UK)
 Deal Masters (UK)
 Deal Or No Deal
+Deal Zone (USA)
 Deal or No Deal
 Deal or No Deal (USA)
 Deal or No Deal US (UK)
@@ -959,6 +956,7 @@ Deal or no Deal
 Death Note
 Death Valley Days (USA)
 Debree
+Def Jam (UK)
 Degrassi
 Degrassi (USA)
 Demand Africa
@@ -1109,9 +1107,11 @@ Gem Jewels - BangBros
 Gem Jewels Tape
 Gem Jewels x Dredd
 Generation Drama
+Genie K-Drama (CA)
 Genie K-Drama (UK)
 Genie K-Drama (USA)
 Genie K-Movie (CA)
+Genie K-Movie (UK)
 Genie K-Movie (USA)
 Genie Movie
 Genie ì•¡ì…˜íŠ¹ì„
@@ -1151,6 +1151,7 @@ Gusto TV (CA)
 Gusto TV (USA)
 GustoTV
 HBCU Go!
+HLN
 HMR
 HSN
 HSN 2
@@ -1172,7 +1173,6 @@ HauntTV
 Hawaii Five-O
 Heartland
 Heartland (USA)
-Hechiceras
 Hechizada
 Hell's Kitchen
 Hell's Kitchen (USA)
@@ -1184,7 +1184,6 @@ Highway Thru Hell
 Highway Thru Hell : Powered by Banijay (UK)
 Highway To Heaven
 Highway to Heaven
-HipHop95
 Historia (USA)
 Historias de Ultratumba
 History & Warfare (CA)
@@ -1218,7 +1217,6 @@ Horror by ALTER (USA)
 Hot 102.9
 Hot 107.9
 Hot 96.9
-Hot 97.5
 Hot Bench
 Hot Ones
 Hot Ones (UK)
@@ -1245,7 +1243,6 @@ ION Mystery
 ION Mystery (USA)
 ION Mystery (WFXT)
 ION Plus
-ION Plus (USA)
 ITV Deportes
 Ice Pilots
 Ice Road Truckers (UK)
@@ -1301,6 +1298,7 @@ Jada Stevens
 Jada Stevens 2
 Jada Stevens 3
 Jadeteen
+Jamie Kennedy Comedy
 Jamie Oliver (USA)
 Jayda
 Jayla Page
@@ -1397,7 +1395,6 @@ La Selección
 LaMúsica TV
 Laff More
 Laff More (USA)
-Las 3 MarÃ­as (USA)
 Las Tortugas Ninja
 Las Vegas
 Lashae
@@ -1564,7 +1561,6 @@ Moviesphere by Lionsgate (UK)
 Mr Bean Animated (UK)
 Mr Bean Live Action (UK)
 Mr. Bean
-Mr. Pickles
 MrBeast
 MrBeast (USA)
 Ms Kay Simone
@@ -1644,9 +1640,9 @@ Nonstop Drama
 Noovo cinÃ©ma (CA)
 Noovo Ã‡a câ€™est drÃ´le (CA)
 Nosey
-Nosey (CA)
 Nosey (USA)
 Novacane
+Novelas Turcas (USA)
 Now 70's (UK)
 Now 70s
 Now 80's
@@ -1766,7 +1762,6 @@ Q93.3
 QVC
 QVC 3
 QVC East
-QVC West
 QVC2
 Qello Concerts
 Queen Rogue
@@ -1812,6 +1807,7 @@ Rev and Roll (USA)
 Revry
 Revry (USA)
 Reyna
+Rick and Morty
 RiffTrax
 RiffTrax (USA)
 Rig TV
@@ -1914,7 +1910,6 @@ Smooth Jazz Florida - Champagne Smooth Jazz
 Smooth Jazz Network
 Smurf TV (UK)
 So Real
-Soma FM - The Trip
 Sonic The Hedgehog
 Sonic The Hedgehog (UK)
 Sonic The Hedgehog (USA)
@@ -1990,6 +1985,7 @@ TMZ (USA)
 TNT
 TNT West
 TODAY All Day
+TODAY All Day (USA)
 TOTALLY TURTLES
 TUDN
 TV CHOSUN ì‹ê° í—ˆì˜ë§Œì˜ ë°±ë°˜ê¸°í–‰
@@ -2111,6 +2107,7 @@ Thrillers 365
 Tiffany & HMR
 TikTok Radio
 TikTok Radio en Español
+Tim and Eric Awesome Show
 Tiny House Nation
 Tiny House Nation (CA)
 Tiny House Nation (UK)
@@ -2174,6 +2171,7 @@ Unique Lives
 Universal Action
 Universal Crime
 Universal Monsters
+Universal Movies
 Universal Westerns
 Universe: Mysteries Solved (USA)
 Univision (WLTV)
@@ -2205,7 +2203,9 @@ Video Game Heroes (UK)
 Violet Myers
 Violet Myers & Hailey Rose
 Violet Myers & Mz Jessie
+Violet Myers 2
 Violet Myers 3
+Vitoria Beatriz
 Vitoria Beatriz 2
 Vive Kanal D Drama
 Vivian Taylor
@@ -2285,6 +2285,7 @@ Yasmina Khan
 Yasmina Khan & Audrey Reid
 Yasmina Khan 2
 Yinyleon
+Your Pretty Face is Going to Hell
 Yu-Gi-Oh
 Yu-Gi-Oh (USA)
 Yu-Gi-Oh!
@@ -2330,6 +2331,7 @@ thelatina 2
 themanseater
 victorialilyx
 wedo movies (UK)
+woahaj
 yurfavdream
 Â¿QuÃ© Culpa Tiene FatmagÃ¼l? (USA)
 ê°€ìš°ìŠ¤ì „ìž
@@ -2357,14 +2359,15 @@ yurfavdream
 ìš©ê°í•œ í˜•ì‚¬ë“¤
 ìš°ë¦¬ì˜ì‹íƒ
 ì–¼ì–´ì£½ì„ ì—°ì• ë”°ìœ„
+ì—°í•©ë‰´ìŠ¤TV
 ì‚´ë¡±ë“œë¦½
 ì”¨ë„¤21+
-ì„œìš¸ê²½ì œTV
 ì•¼í•œ ì‚¬ì§„ê´€
 í¬ì¼“ëª¬
 íž™ìœ¼ëœ¸
 íˆ¬ë‹ˆë²„ìŠ¤ ëª…íƒì • ì½”ë‚œ (ìžë§‰)
 íˆ¬ë‹ˆë²„ìŠ¤ ì§±êµ¬ëŠ” ëª»ë§ë ¤
+í˜„ëŒ€í™ˆì‡¼í•‘
 í˜„ëŒ€í™ˆì‡¼í•‘+Shop
 í–‰ë³µë°°í‹€
 í• ëª…ìˆ˜
