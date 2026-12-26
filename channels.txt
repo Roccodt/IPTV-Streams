@@ -39,14 +39,13 @@
 1206 Sony One | Comedy TV
 1207 Sony One | FAVES
 1210 Mr.Bean Live
-1230 Xena Warrior Princess
 1240 More TV Sci-fi
 1245 Dynasty
 1260 Anger Management
 1261 Are We There Yet?
 1281 Sabrina The Teenage Witch
-1295 ROMCOM K-Drama
 1302 INFAST
+1308 Hot Ones
 131 TYT
 1310 Robot Wars by Mech+
 1311 Wipeout Xtra
@@ -66,10 +65,8 @@
 1425 Sony One | Dragons\' Den
 143 Canal 6 CDMX
 1431 Great British Menu
-1433 The Real Housewives
 1434 LITTLE WOMEN: LA
 1436 The Biggest Loser
-1438 Million Dollar Listing
 1439 Hoarders
 144 CANAL 6 Monterrey
 1440 Intervention
@@ -132,7 +129,6 @@
 1586 PBS Science
 1587 AIR & SPACE
 1591 Modern Marvels
-1618 Red Bull TV
 1620 MTRSPT1
 1627 FUEL TV
 1631 PFL MMA
@@ -143,11 +139,13 @@
 165 60 Minutes
 1809 Mr.Bean
 1814 Yu-Gi-Oh
+1845 Arthur
 1859 Pop UP
 1860 POP
 1861 Tiny POP
 1862 BABY SHARK TV
 1863 ducktv
+1899 Robocar POLI
 1920 Qwest TV
 1925 TRACE URBAN
 1940 Now 70s
@@ -170,7 +168,6 @@
 205 Awe plus
 205 Frasier
 205 Unsolved Mysteries
-206 Forensic Files
 207 Autentic Travel
 208 Three's Company
 208 Travelxp
@@ -180,6 +177,7 @@
 210 The Love Boat
 210 Universal Movies
 212 Free Movies Plus
+212 傲慢と偏見
 213 Corazón
 213 LG Channels Romance Showcase
 215 Inside Outside
@@ -196,12 +194,12 @@
 221 InFast-Lifestyle HD
 221 Infast-Lifestyle-HD
 221 Shout! Movies
+221 Unsolved Mysteries
 222 The Beverly Hillbillies
 223 Baywatch
 224 GET
 225 AIR & SPACE
 227 48 Hours
-227 Universal Action
 228 Court TV Legendary Trials
 229 The Judge Judy Channel
 230 Nikita
@@ -209,7 +207,6 @@
 232 Gusto TV
 232 MasterChef
 233 Hells Kitchen
-234 It\'s Showtime at the Apollo
 235 Are We There Yet
 236 Love Thy Neighbor
 237 El Encantador de Perros
@@ -230,8 +227,8 @@
 249 @K-MUSIC
 25 Words or Less
 250 Amasian TV
-251 NEW KPOP
 252 Screambox TV
+255 Super Channel Hearties
 256 Scares by Shudder
 257 Outersphere
 258 Alfred Hitchcock Presents
@@ -250,9 +247,11 @@
 274 Mysterious Worlds
 274 The Andy Griffith Show
 275 MythBusters
+276 It's Showtime at the Apollo
 276 MagellanTV Now
 277 Curiosity Now
 278 Modern Innovations
+280 Dr. G: Medical Examiner
 280 The Incredible Dr Pol
 281 Cheaters
 281 PBS Genealogy
@@ -260,6 +259,7 @@
 282 Historian
 283 Dance Moms
 283 Nosey
+284 Hell's Kitchen
 284 Say Yes to the Dress
 285 MasterChef
 285 Matched Married Meet
@@ -276,13 +276,13 @@
 294 Curiosity Now
 295 Million Dollar Listing Vault
 295 Modern Marvels
-296 E! Keeping Up
 297 Spooks (MI-5)
 297 The Osbournes
 298 Jersey Shore
 298 Matlock
 299 Dog Whisperer with Cesar Millan
 299 Walker Texas Ranger
+300 BABY SHARK TV
 300 Diagnosis Murder
 300 Xtreme Outdoor Presented by HISTORY
 301 Baywatch
@@ -339,7 +339,6 @@
 332 Catfish
 332 Fear Factor
 334 People Are Awesome
-335 Hell\'s Kitchen
 336 The Amazing Race
 337 Survivor
 338 Ink Master
@@ -362,15 +361,12 @@
 358 Crunchyroll
 359 ANIME x HIDIVE
 361 Anime 24/7
-361 SBS K-drama
-364 Devilish Joy
-365 My Secret Romance
 372 Las Vegas
 373 5-Minute Crafts
 373 Lawless
+374 NEW KFOOD
 374 Nash Bridges
 375 Universal Crime
-376 Buen Viaje
 377 Crime ThrillHer
 378 FashionTV
 379 Mi Coche Clásico
@@ -382,7 +378,6 @@
 385 I (Almost) Got Away with It
 385 Nature Time
 386 Dog The Bounty Hunter
-386 Naturaleza
 388 Curiosity Explora International
 389 Dateline 24/7
 389 TIME
@@ -413,7 +408,6 @@
 439 Barney
 443 123 GO!
 443 NHL
-450 NatureVision
 450 T2
 450 TraceUrban
 451 Trace Latina
@@ -452,11 +446,13 @@
 497 Adventure Earth
 497 The Pet Collective
 497 Tortues Ninja TV
+4UV (USA)
 5 Cops
 5 Cops (UK)
 5 Emergency Rescue
 5 Exploring Britain
 5 Exploring Britain (UK)
+5 StarMax
 5 Trucking Hell
 50 Cent Action
 500 FailArmy
@@ -470,6 +466,7 @@
 506 Hunter x Hunter
 507 Captain Tsubasa
 507 Family Ties
+508 Kongsuni
 508 Three\'s Company
 509 Cheers + Frasier
 510 Teenvee
@@ -488,14 +485,16 @@
 566 Qwest TV
 590 SpongeBob SquarePants
 591 NickToons
-596 Strawberry Shortcake
+593 Sonic The Hedgehog
 597 BABY SHARK TV
 599 Super Simple Songs
 60 Minutes
+602 Camino al cielo
 602 TOTALLY TURTLES
 603 Kids TV
 603 Peppa Pig
 604 Super Simple Songs
+606 Baby Einstein
 606 Los archivos del FBI
 607 BABY SHARK TV
 608 Cazador de Homicidas
@@ -503,18 +502,18 @@
 609 Archivos Forenses
 610 Historias de Ultratumba
 611 Autentic History
-611 Rainbow Ruby
 611 The New Detectives
 612 Misterios sin Resolver
 613 Misterios Medicos
 614 PBS Retro
 622 History Hit
 625 PBS History
+626 Big
 626 PBS Science
 627 Garfield and Friends
 627 Modern Marvels
 630 BRAT TV
-634 Cinderella and Four Knights
+635 ROMCOM K-Drama
 642 InWonder HD
 648 Wonder
 650 FailArmy
@@ -561,7 +560,6 @@
 752 WildEarth
 753 Love Nature
 754 PBSNature
-756 NatureVision
 758 Homeful
 759 At Home with Family Handyman
 760 Tiny House Nation
@@ -601,7 +599,7 @@
 851 Rakuten Viki
 852 Duck Dynasty
 853 ROMCOM K-Drama
-855 My Little Pet
+856 NEW KPOP
 857 NEW KFOOD
 858 Ax Men
 859 Ice Road Truckers
@@ -632,6 +630,7 @@ ADN40
 AJ216
 ALF
 ALLBLK Gems
+ALLBLK Gems (USA)
 AMC Thrillers
 AMC en EspaÃ±ol (USA)
 AMERICATEVÉ
@@ -683,6 +682,7 @@ AdultIPTV.net Threesome
 Adventure Earth (UK)
 Advore
 Alanna Pow
+Alfred Hitchcock Presents
 Alien Nation by DUST
 Alien Nation by DUST (USA)
 All Babies Channel
@@ -692,6 +692,7 @@ All Reality WE tv
 All Reality We TV
 All Reality We TV (USA)
 All Underground Hip Hop Radio
+All Weddings We TV
 All Weddings We TV (USA)
 All-Out Reality (USA)
 Alone By History (USA)
@@ -710,7 +711,6 @@ American Crimes (USA)
 American Idol (UK)
 American Ninja Warrior
 American Pickers
-American Pickers by History (USA)
 Anais Amore
 Anais Amore 2
 Ancient Aliens
@@ -726,12 +726,12 @@ Anime All day (USA)
 Anissa Miller
 Antiques Road Show UK
 Antiques Road Trip
+Antiques Road Trip (UK)
 Antiques Roadshow (CA)
 Antiques Roadshow (USA)
 Antiques Roadshow UK
 Aoki Orgy
 Aqua
-Aqua Teen Hunger Force
 Arabella Mia
 Arabelle Raphael & Azzy Star
 Archivos Extraterrestres
@@ -763,6 +763,7 @@ Azzy Star
 B Gigi Tag Team
 BABY SHARK TV
 BUZZR
+BUZZR (USA)
 BYUtv (USA)
 Baby Einstein (CA)
 Baby Einstein (USA)
@@ -782,6 +783,7 @@ Bassmaster
 Baywatch
 Baywatch (USA)
 Beach Bonfire Vibes (USA)
+Beca Barbie
 Beca Barbie 2
 Bellator MMA
 Best of Dr. Phil
@@ -802,6 +804,7 @@ Bizaar
 Bizarre Foods with Andrew Zimmern
 Black Family Sitcoms
 Black Ink Crew
+Black Jesus
 Blaze Live
 Blippi (USA)
 Blue Bloods
@@ -823,7 +826,6 @@ Bravo Vault
 Briellah
 Briellah 2
 Briellah 3
-Bring It! (USA)
 BritBox Mysteries
 BritBox Mysteries (USA)
 Britbox Mysteries
@@ -835,8 +837,6 @@ CBC Comedy (CA)
 CBS (KKTV)
 CBS (WHIO)
 CBS en español
-CG MMA En EspaÃ±ol (USA)
-CJ ENM MOVIE
 CMT Equal Play
 COMET
 COPS
@@ -864,6 +864,7 @@ Catfish (UK)
 Caught on Tape (USA)
 Cece
 Chanel Heart
+Chanel Star
 Chasing Criminals
 Cheaters
 Cheaters (USA)
@@ -881,7 +882,7 @@ Clarity 4K (USA)
 Cold Case Files (USA)
 Comatozze
 Combat War Channel
-Combate Global MMA (CA)
+Combate Global MMA (USA)
 Come Dine With Me
 Come Dine With Me (UK)
 Come Dine with Me
@@ -893,6 +894,7 @@ Comedy Dynamics
 Comedy Dynamics (USA)
 Comedy Movies - Rakuten TV (UK)
 Comet
+Como Dice el Dicho (USA)
 Conan O'Brien TV (UK)
 Conan O'Brien TV (USA)
 Confess by Nosey
@@ -929,7 +931,6 @@ Dallas Cowboys Cheer (USA)
 Dance Moms
 Dance Moms (CA)
 Dance Moms (USA)
-Danger TV
 DangerTV (CA)
 DangerTV (USA)
 Danja Angel
@@ -996,6 +997,7 @@ DraftKings
 DraftKings Network
 DraftKings Network (USA)
 Drama Life (USA)
+Drama Movies - Rakuten TV (UK)
 Dream Corp LLC
 Driply
 Drone TV
@@ -1070,7 +1072,6 @@ Fear Factor
 Fear Factor (USA)
 Feel Good Drama
 Fifth Gear
-Fireplace 4K
 Fireplace Vibes (UK)
 Fireplace Vibes (USA)
 First 48
@@ -1089,6 +1090,7 @@ Frasier
 Freaky C
 Funny AF
 Funsized Megan & Zoey Uso
+Galanes (USA)
 Game & Fish TV (USA)
 Game Show Central
 Game Show Central (CA)
@@ -1148,6 +1150,7 @@ HMR
 HSN
 HSN 2
 HSN East
+HSN West
 HTX
 HTX 2
 HTX 3
@@ -1199,6 +1202,7 @@ Homeful (USA)
 Homes Under Hammer
 Homes Under the Hammer (UK)
 Honey
+Honey & Rue Lynn
 Honey 2
 Honey 3
 Honey 4
@@ -1232,7 +1236,6 @@ INWILD (UK)
 ION
 ION (USA)
 ION Mystery
-ION Mystery (USA)
 ION Mystery (WFXT)
 ION Plus
 ION Plus (USA)
@@ -1386,6 +1389,7 @@ La Familia del Barrio
 La Selección
 LaMúsica TV
 Laff More
+Laff More (USA)
 Las Tortugas Ninja
 Las Vegas
 Lashae
@@ -1398,7 +1402,6 @@ Law&Crime
 Law&Crime (CA)
 Lawless by Lionsgate
 Leahndra
-Leave It to Beaver
 Leave it to Bryan
 Lena The Plug & Jason Luv
 Les DÃ©batteurs de Noovo (CA)
@@ -1463,7 +1466,6 @@ M2
 MBN
 MBN ë‚˜ëŠ” ìžì—°ì¸ì´ë‹¤
 MBN ì†í’€ì´ì‡¼ ë™ì¹˜ë¯¸
-MBN íœ´ë¨¼ë‹¤í ì‚¬ë…¸ë¼ë©´
 MF
 MFF
 MHz Mysteries (USA)
@@ -1480,7 +1482,6 @@ Mandy Muse
 Mandy Muse 2
 MasterChef
 Masterchef UK: 'Powered by Banijay' (UK)
-Matched Married Meet (USA)
 Matched Married Meet by Lifetime
 Matlock
 Mattel Jr. (USA)
@@ -1539,7 +1540,6 @@ Most Haunted
 MotorRacing (UK)
 MotorTrend FAST TV
 MotorTrend FAST TV (USA)
-Mountain Men (USA)
 Movie Favorites By Lifetime
 Movie Favorites By Lifetime (USA)
 Movie Hub
@@ -1564,6 +1564,7 @@ My Little Pony
 My Time Movie Network
 MyTime Movie Network (UK)
 MyTime Movie Network (USA)
+Mysteries Xplored (USA)
 Mysterious Worlds
 Mystery TV
 Mystery TV (UK)
@@ -1699,7 +1700,6 @@ Paramount+ Picks
 Paranormal Files
 Paranormal State
 Paris
-Parliament TV
 Paternity Court
 Pawn Stars (USA)
 Paws & Claws
@@ -1727,6 +1727,7 @@ Pool Party 2
 Popeye
 Popflix (UK)
 Portlandia
+Portlandia (USA)
 Power 106.3
 Power 92
 Power Rangers
@@ -1796,6 +1797,7 @@ Rev and Roll (USA)
 Revry
 Revry (USA)
 Reyna
+Rick and Morty
 RiffTrax
 RiffTrax (USA)
 Rig TV
@@ -1808,6 +1810,7 @@ Road Renegades (USA)
 Robot Wars by Mech+
 Robot Wars by Mech+ (UK)
 Romance 365
+Romance Movies - Rakuten TV (UK)
 Rookie Blue
 Rookie Blue: Policías Novatos
 Rovr Pets (USA)
@@ -1855,7 +1858,6 @@ Savannah Bond
 Savannah Bond 2
 Savannah Bond 3
 Savannah Bond 4
-Saved by the Bell
 Savi
 Say Yes to the Dress
 Scare Tactics
@@ -1871,7 +1873,6 @@ Sensical Makers (USA)
 Sensing Murder
 Serenity
 Shades of Black
-Shades of Black (USA)
 Shawna Lynn
 She Wrote
 ShopLC
@@ -1887,7 +1888,6 @@ Sitcom Legends
 Sketchy AF
 Skull Bound TV
 SlimAT
-Slugterra (USA)
 Smithsonian Channel Selects
 Smooth Jazz
 Smooth Jazz 88.9
@@ -1895,7 +1895,6 @@ Smooth Jazz Box
 Smooth Jazz California
 Smooth Jazz Florida - Champagne Smooth Jazz
 Smooth Jazz Network
-Smurf TV (UK)
 So Real
 Soma FM - The Trip
 Sonic The Hedgehog
@@ -1933,7 +1932,6 @@ Steffy Moreno & Alexis Doll
 Stella Brooks
 Steph Murves
 Storage Wars: LA (USA)
-Stories by AMC
 Storm Vibes (USA)
 Story Television
 Strawberry Shortcake (UK)
@@ -1999,6 +1997,7 @@ Tastemade Home
 Tastemade Home (USA)
 Tastemade Smokehouse
 Tastemade Travel
+Tastemade Travel (USA)
 Tastemade Travel Channel
 Tatted Mami
 Tatted Mamii
@@ -2284,6 +2283,7 @@ Zen Mami
 Zoey Grey
 Zoey Reyes
 Zoey Uso
+Zona TUDN (USA)
 ZooMoo (USA)
 babycotton99
 barbienjd
@@ -2320,7 +2320,6 @@ victorialilyx
 wedo movies (UK)
 woahaj
 yurfavdream
-Â¿QuÃ© Culpa Tiene FatmagÃ¼l? (USA)
 ê°€ìš°ìŠ¤ì „ìž
 ê³ ë…í•œ ë¯¸ì‹ê°€
 êµ¬í•„ìˆ˜ëŠ” ì—†ë‹¤
