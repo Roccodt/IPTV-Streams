@@ -32,19 +32,22 @@
 1127 Sparkle Movies - Light & Love
 1150 Grjngo - Western Movies
 116 Telediario Now
+1165 NEW KMOVIES
 117 C4 en Alerta
 120 TeleFórmula
 1205 Sony One | Thriller TV
 1206 Sony One | Comedy TV
 1207 Sony One | FAVES
 1210 Mr.Bean Live
+1220 Northern Exposure
 1230 Xena Warrior Princess
+1231 Hercules
 1240 More TV Sci-fi
 1245 Dynasty
 1260 Anger Management
+1261 Are We There Yet?
 1281 Sabrina The Teenage Witch
 1302 INFAST
-1308 Hot Ones
 131 TYT
 1310 Robot Wars by Mech+
 1311 Wipeout Xtra
@@ -60,7 +63,6 @@
 1422 Inside Crime
 1423 Antiques Road Trip
 1424 Deal Masters
-1425 Sony One | Dragons\' Den
 143 Canal 6 CDMX
 1431 Great British Menu
 1434 LITTLE WOMEN: LA
@@ -99,7 +101,6 @@
 1511 Travelxp
 1515 Life Down Under
 1520 Gusto TV
-1525 Love Wine
 1530 Homes Under the Hammer
 1531 Inside Outside
 1532 Flipping Nation
@@ -135,7 +136,6 @@
 1640 Unbeaten
 1642 Trace Stars
 165 60 Minutes
-1809 Mr.Bean
 1814 Yu-Gi-Oh
 1845 Arthur
 1859 Pop UP
@@ -146,6 +146,7 @@
 1871 The Wiggles
 1920 Qwest TV
 1925 TRACE URBAN
+1932 YG TV
 1940 Now 70s
 1941 Now 80s
 195 CTV Laughs
@@ -165,6 +166,7 @@
 205 AWE Plus
 205 Awe plus
 205 Frasier
+205 Unsolved Mysteries
 206 Forensic Files
 207 Autentic Travel
 208 Three's Company
@@ -172,6 +174,7 @@
 209 MovieSphere
 209 The Beverly Hillbillies
 210 The Love Boat
+210 Universal Movies
 212 Free Movies Plus
 213 Corazón
 213 LG Channels Romance Showcase
@@ -194,7 +197,6 @@
 224 GET
 225 AIR & SPACE
 227 48 Hours
-227 Universal Action
 228 Court TV Legendary Trials
 229 The Judge Judy Channel
 230 Nikita
@@ -219,10 +221,10 @@
 245 The Good Wife
 247 Nip/Tuck
 248 Stories by AMC
+249 @K-MUSIC
 25 Words or Less
 250 Amasian TV
 252 Screambox TV
-255 Super Channel Hearties
 256 Scares by Shudder
 257 Outersphere
 258 Alfred Hitchcock Presents
@@ -314,7 +316,6 @@
 320 Ghost Hunters
 321 Crunchyroll
 321 YoungHollywood
-322 Little House on the Prairie
 323 Lifetime Movies Love & Drama
 324 Intervention
 324 MyTime Movie Network
@@ -323,6 +324,7 @@
 327 5 Minutes Craft
 327 The Price Is Right
 328 Game Show Central
+329 Family Feud
 330 Deal or No Deal
 331 Project Runway
 331 Wipeout Xtra
@@ -355,13 +357,13 @@
 373 5-Minute Crafts
 373 Lawless
 374 Nash Bridges
+375 Universal Crime
 376 Buen Viaje
 377 Crime ThrillHer
 378 FashionTV
 379 Mi Coche Clásico
 379 Mission Impossible
 380 ION Mystery
-380 Running Man
 381 CSI: NY
 382 American Crimes
 383 First 48
@@ -373,6 +375,7 @@
 389 Dateline 24/7
 389 TIME
 390 48 Hours
+393 World\'s Most Evil Killers
 394 Cold Case Files
 395 Live PD Presents
 397 COPS
@@ -437,7 +440,6 @@
 497 Adventure Earth
 497 The Pet Collective
 497 Tortues Ninja TV
-5 Cops
 5 StarMax
 50 Cent Action
 500 FailArmy
@@ -451,6 +453,7 @@
 506 Hunter x Hunter
 507 Captain Tsubasa
 507 Family Ties
+508 Kongsuni
 508 Three\'s Company
 509 Cheers + Frasier
 510 Teenvee
@@ -472,16 +475,17 @@
 597 BABY SHARK TV
 599 Super Simple Songs
 60 Minutes
-600 Baby Einstein
 602 TOTALLY TURTLES
 603 Kids TV
 603 Peppa Pig
 604 Super Simple Songs
+606 Baby Einstein
 606 Los archivos del FBI
 607 BABY SHARK TV
 608 Cazador de Homicidas
 608 Kids TV
 609 Archivos Forenses
+609 Sonic The Hedgehog
 610 Historias de Ultratumba
 611 Autentic History
 611 The New Detectives
@@ -491,14 +495,15 @@
 614 PBS Retro
 622 History Hit
 625 PBS History
+626 Big
 626 PBS Science
 627 Garfield and Friends
 627 Modern Marvels
 630 BRAT TV
-631 My Secret Romance
 642 InWonder HD
 648 Wonder
 650 FailArmy
+651 Las Mejores Bromas
 670 Real Crime
 671 Crime 360
 699 DAZN TV
@@ -531,6 +536,7 @@
 726 Strongman Champions League
 728 Estrellas de Acción
 732 Real Madrid
+737 Todo Crimen
 738 Runtime Crimen
 741 Trace Stars
 743 Red Bull TV
@@ -541,6 +547,7 @@
 752 WildEarth
 753 Love Nature
 754 PBSNature
+756 NatureVision
 758 Homeful
 759 At Home with Family Handyman
 760 Tiny House Nation
@@ -600,6 +607,7 @@
 ACC Digital Network
 AJ216
 ALF
+AMC Thrillers
 AMERICATEVÉ
 AWE Encore
 AWE Plus
@@ -609,13 +617,11 @@ Aaliyah Hadid
 Aaliyah Hadid On Ricky's Room
 Action Hollywood Movies
 Adriana Maya
+Adriana Maya 2
 Adult Swim Daily Animated
+Adult Swim Infomercials
 Adult Swim Last Stream On The Left
 Adult Swim Loiter Squad
-Adult Swim Off The Air
-Adult Swim Robot Chicken
-Adult Swim Samurai Jack
-Adult Swim The Eric Andre Show
 AdultIPTV.net Anal
 AdultIPTV.net Asian
 AdultIPTV.net Big Ass
@@ -701,8 +707,6 @@ Big 12 Studios
 Bizaar
 Bizarre Foods with Andrew Zimmern
 Black Jesus
-Bondi Rescue
-Born to Kill
 Boston 25
 Bounce
 Bounce XL
@@ -720,7 +724,6 @@ Car Chase
 Caso Cerrado
 Cassie Lenoir
 Cassie Lenoir 2
-Catfish
 Cece
 Chanel Heart
 Chanel Star
@@ -774,7 +777,6 @@ Dog Whisperer
 Dove
 Dr. Phil
 DraftKings Network
-Dream Corp LLC
 Driply
 Drone TV
 Dungeons & Dragons Adventures
@@ -947,13 +949,16 @@ Kush
 LOL Network
 LUCHA PLUS
 Laff More
+Las Vegas
 Lashae
 Lashae 2
 Lassie
 Law & Crime
+Law & Order
 Law&Crime
 Lawless by Lionsgate
 Leahndra
+Leave It to Beaver
 Lena The Plug & Jason Luv
 LexLaFlame
 Lidia's Kitchen
@@ -989,11 +994,9 @@ Maddison Black
 MagellanTV Wildest
 Mandy Muse
 Mandy Muse 2
-MasterChef
 Maya Bijou
 McLeod's Daughters
 Melztube
-Metalocalypse
 Mexicuban & Greedy Grove
 Midsomer Murders
 Mila Milkshake
@@ -1011,7 +1014,6 @@ Monster Jam
 Monsters & Nightmares
 MotorTrend FAST TV
 MovieSphere by Lionsgate
-Mr. Pickles
 Ms Kay Simone
 Ms Kay Simone 2
 Ms Sethi
@@ -1088,6 +1090,7 @@ Pink Kitty 2
 Places & Spaces
 Pool Party
 Pool Party 2
+Portlandia
 Power 106.3
 Power 92
 Power Rangers
@@ -1113,6 +1116,7 @@ Queen Rogue
 Queen Rogue & Twerking Elle
 Qwest TV
 RACER Select
+RACER Select (USA)
 REELZ Famous & Infamous
 ROI TV
 RVTV
@@ -1139,6 +1143,7 @@ Robot Wars by Mech+
 Roxanne Roselle
 Roxie Sinner
 Rue Lynn
+Runtime Español
 Ruth Lee
 Ryan Conner
 Ryan Conner 2
@@ -1153,6 +1158,8 @@ SSLala
 Sage Dovina
 Salarrea
 Salarrea & Mia Malkova
+Samsung Showcase (USA)
+Samsung Wild Life (USA)
 Sandy Love & Jolla PR
 Santa Muerte
 Sara Retali
@@ -1190,8 +1197,12 @@ Smooth Jazz Box
 Smooth Jazz California
 Smooth Jazz Florida - Champagne Smooth Jazz
 Smooth Jazz Network
+So Real
 Soma FM - The Trip
+Sonic The Hedgehog (USA)
+Sony One Novelas (USA)
 Squidbillies
+Stadium (USA)
 Starfire
 Starry Sigh
 Stash TV
@@ -1206,6 +1217,7 @@ Summer
 Sunny Bunny
 SupaSoaka
 SupaSoaka 2
+Super Simple Songs
 Supermarket Sweep
 Sweet Escapes
 Sweet Monae
@@ -1232,6 +1244,7 @@ Tastemade Travel Channel
 Tatted Mami
 Tatted Mamii
 Tekken 8
+Telediario Now
 Tessa Thomas
 Texas
 Thalia Diaz
@@ -1256,14 +1269,13 @@ The Pet Collective
 The Price is Right: The Barker Era
 The Red Green Show
 The Rifleman
-The Venture Bros.
+The Walking Dead Universe
 The Wu Tang Collection TV
 The Yorkshire Vet & Friends
 TheGrio
 TheUpperLeft
 Three Stooges+
 Tiffany & HMR
-Tim and Eric Awesome Show
 Tiny Spice
 Today's Homeowner
 Tommy King
@@ -1291,7 +1303,6 @@ U-Haul
 UniMás (WFUT)
 Unique Lives
 Universal Action
-Universal Crime
 Universal Monsters
 Universal Movies
 Universal Westerns
@@ -1364,7 +1375,6 @@ Yasmina Khan
 Yasmina Khan & Audrey Reid
 Yasmina Khan 2
 Yinyleon
-Your Pretty Face is Going to Hell
 Yum The Boss
 Yuri Dreamz
 Zen Mami
